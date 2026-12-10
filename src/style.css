@@ -1,0 +1,250 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080808;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 45px 0;
+}
+
+/* TITULO DEL TORNEO */
+
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.subtitle {
+  color: #238636;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+}
+
+.header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.header h1 span {
+  color: #e53935;
+}
+
+.header > p:last-child {
+  color: #999999;
+  font-size: 14px;
+}
+
+/* FORMULARIO Y TABLA */
+
+.form-card,
+.table-card {
+  background: #151515;
+  color: #ffffff;
+  border: 1px solid #252525;
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px #00000055;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+/* CAMPOS DEL FORMULARIO */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group > label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  color: #dddddd;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 14px 18px;
+  background: #080808;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 50px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="text"]::placeholder {
+  color: #777777;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #238636;
+  box-shadow: 0 0 5px #23863655;
+}
+
+select {
+  cursor: pointer;
+}
+
+select option {
+  background: #151515;
+  color: #ffffff;
+}
+
+/* GENERO */
+
+.radio-group {
+  display: flex;
+  gap: 25px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #dddddd;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+input[type="radio"] {
+  accent-color: #238636;
+  cursor: pointer;
+}
+
+/* BOTON DE INSCRIPCION */
+
+.btn-register {
+  width: 100%;
+  padding: 15px;
+  background: #238636;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-register:hover {
+  background: #176b29;
+  transform: translateY(-2px);
+}
+
+/* TABLA */
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.table-header span {
+  background: #238636;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 50px;
+  font-size: 12px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+th {
+  background: #080808;
+  color: #ffffff;
+  padding: 15px;
+  text-align: left;
+  font-size: 13px;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #303030;
+  color: #dddddd;
+  font-size: 13px;
+}
+
+tbody tr:hover {
+  background: #202020;
+}
+
+.empty {
+  text-align: center;
+  color: #888888;
+  padding: 25px;
+}
+
+/* BOTON ELIMINAR */
+
+.btn-delete {
+  background: #b32626;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-delete:hover {
+  background: #e53935;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+  text-align: center;
+  color: #777777;
+  padding: 20px;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .form-card,
+  .table-card {
+    padding: 20px;
+  }
+
+  .table-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
